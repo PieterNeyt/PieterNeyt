@@ -6,7 +6,7 @@
 
 <br clear="left" />
 
-- 🎓 Bachelor's in Applied Computer Science @KdG, currently pursuing a Master's in Electronics engineering @Ugent
+- 🎓 Bachelor's in Applied Computer Science @KdG
 - 💻 Full-stack developer from Belgium
 
 ### 🧰 Things I code with
